@@ -4,5 +4,6 @@ set -eo pipefail
 
 docker build --file 2025.08/Dockerfile -t cimg/android:2025.08.1 -t cimg/android:2025.08 --platform linux/amd64 --push .
 docker build --file 2025.08/ndk/Dockerfile -t cimg/android:2025.08.1-ndk -t cimg/android:2025.08-ndk --platform linux/amd64 --push .
-docker build --file 2025.08/node/Dockerfile -t cimg/android:2025.08.1-node -t cimg/android:2025.08-node --platform linux/amd64 --push .
-docker build --file 2025.08/browsers/Dockerfile -t cimg/android:2025.08.1-browsers -t cimg/android:2025.08-browsers --platform linux/amd64 --push .
+# docker build --file 2025.08/node/Dockerfile -t cimg/android:2025.08.1-node -t cimg/android:2025.08-node --platform linux/amd64 --push .
+# docker build --file 2025.08/browsers/Dockerfile -t cimg/android:2025.08.1-browsers -t cimg/android:2025.08-browsers --platform linux/amd64 --push .
+docker build --file 2024.07/flutter/Dockerfile -t ci/android:2024.07.1-flutter-3.22.0 --platform linux/amd64 .
