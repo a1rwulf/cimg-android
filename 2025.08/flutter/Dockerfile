@@ -28,6 +28,8 @@
     SHELL ["/bin/bash", "-c"]
     
     RUN yes | flutter doctor --android-licenses
+
+    RUN flutter precache --android
     
     # ARG USERNAME=a1rwulf
     # ARG USER_UID=1000
